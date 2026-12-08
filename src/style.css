@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  color: #182f26;
+  background: #eff3ed;
+  font-family: system-ui, sans-serif;
+}
+h1 { font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 800; line-height: 1.1; margin: .3rem 0 .75rem; }
+h2 { font-size: 1.2rem; font-weight: 750; }
+h3 { font-weight: 750; }
+.eyebrow { font-size: .75rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; color: #346546; }
+.muted { color: #506358; }
+.site-header { background: #182f26; color: white; }
+.panel { background: #fff; border: 1px solid #d1ddd2; border-radius: 1rem; padding: 1.25rem; }
+label { display: grid; gap: .375rem; font-size: .9rem; font-weight: 650; }
+input:not([type="checkbox"]), select { width: 100%; border: 1px solid #9daf9f; padding: .65rem .75rem; border-radius: .5rem; }
+input[type="checkbox"] { accent-color: #205d3a; }
+button { cursor: pointer; padding: .6rem .9rem; border-radius: .6rem; font-weight: 700; }
+button:disabled { opacity: .6; cursor: wait; }
+:focus-visible { outline: 2px solid #256b40; outline-offset: 3px; }
+.primary { background: #205d3a; color: white; }
+.secondary { border: 1px solid #a5b9aa; }
+.entry { border-top: 1px solid #d1ddd2; padding-top: 1rem; }
+.photo { width: 100%; max-height: 16rem; object-fit: cover; border-radius: .65rem; }
+.risk { background: #eaf3e9; color: #25543a; border-radius: .4rem; padding: .2rem .5rem; font-size: .8rem; font-weight: 700; }
+.risk.high { background: #ffe5de; color: #8c2715; }
